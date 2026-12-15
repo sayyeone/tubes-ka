@@ -1,0 +1,19 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints & scratch
+.ipynb_checkpoints/
+test.ipynb
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

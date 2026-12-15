@@ -1,0 +1,11 @@
+{
+  "selected_features": [
+    "restaurant_type",
+    "restaurant_primary_category",
+    "restaurant_rating",
+    "distance_km",
+    "weather",
+    "traffic_level",
+    "restaurant_preparation_time_minutes"
+  ]
+}
